@@ -2,7 +2,6 @@
 
 # 1. GAME OVERVIEW
 **TITLE**: Enemy Dead Ahead!
-
 **PLATFORM**: PC Standalone
 
 **GENRE**: Action/Adventure
