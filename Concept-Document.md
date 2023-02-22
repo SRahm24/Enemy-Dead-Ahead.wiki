@@ -39,6 +39,10 @@ Players will be subjected to quick-time events of inputting the correct coordina
 
 ***
 
-4 Premise
+# 4 Premise
 Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorporates elements such as a dynamically shifting playing field and quick time events when sending in a fire mission, to strike before the enemy vanishes. Players must remain vigilant in order to strategize for success. This is because the enemy will change their location to reflect how quickly things can change, whether or not in their favor.
+## 4.1 Game Setting
+The game takes place on a grid of squares, where each player takes turns trying to guess the location of their opponent's ships.
+## 4.2 Objective of the Player
+The goal of Battleship is to sink all of your opponent's ships before they sink all of yours. The player will take turns with the AI, guessing the coordinates of their opponent's ships in order to try to hit and sink them. The player who sinks all of their opponent's ships first is the winner, unless the AI manages to outsmart the player and sink their fleet first.
 
