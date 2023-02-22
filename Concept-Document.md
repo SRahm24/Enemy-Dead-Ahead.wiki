@@ -7,9 +7,13 @@
 * **RATING**: (E) ESRB
 * **TARGET**: Casual gamers (aging from 8-16)
 
+***
+
 ## 1.1 Synopsis
 Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorporates elements such as a dynamically shifting playing field and quick time events when sending in a fire mission, to strike before the enemy vanishes. Players must remain vigilant in order to strategize for success. This is because the enemy will change their location to reflect how quickly things can change, whether or not in their favor.
 > Eliminate the enemy fleet, whose location is never known for sure and always changing. Launch a full-scale attack to ensure their destruction once and for all, but inputting the correct codes for your fire missions is the difference between life and death!
+
+***
 
 # 2 GAME FEATURES
 ## 2.1 Unique Features
@@ -17,7 +21,11 @@ Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorpo
 * Fun for all ages; intense and strategic gameplay
 * Battleship but for armchair generals
 
+***
+
 # 3 Game Objectives
 The objective of Battleship is to try and sink all of the opponent's ships before they can sink all of yours. The player takes turns with the AI trying to guess the location of the other's ships, and the first one to sink all of their opponent's ships wins the game.
 ## 3.1 Secondary Objectives
 Players will be subjected to quick-time events of inputting the correct coordinates of their suspected grid; should they fail or enter in the incorrect coordinate, the fire mission will miss, or even potentially hit, its intended target by a grid. However, your enemy has outsmarted you - they are constantly maneuvering in efforts to slip away from total annihilation - changing positions every turn before they send in a fire mission on your targets. Time is truly of the essence.
+
+***
