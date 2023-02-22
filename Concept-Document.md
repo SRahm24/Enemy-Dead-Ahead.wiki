@@ -1,13 +1,21 @@
 # CONTENTS
-[GAME OVERVIEW](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#1-game-overview)
-[HIGH CONCEPT](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#11-high-concept)
-[GAME FEATURES](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#2-game-features)
-[UNIQUE SELLING POINTS](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#21-unique-selling-points)
-[GAME OBJECTIVES](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#3-game-objectives)
-[SUB-OBJECTIVES](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#31-sub-objectives)
-[PREMISE](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#4-the-premise)
-[GAME SETTING](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#41-game-setting)
-[PLAYER’S ROLE](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#42-players-role)
+1. [GAME OVERVIEW](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#1-game-overview)
+
+    i. [SYNOPSIS](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#11-synopsis)
+
+2. [GAME FEATURES](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#2-game-features)
+
+    i. [UNIQUE FEATURES](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#21-unique-features)
+
+3. [GAME OBJECTIVES](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#3-game-objectives)
+
+    i. [SECONDARY OBJECTIVES](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#31-secondary-objectives)
+
+4. [PREMISE](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#4-premise)
+
+    i. [GAME SETTING](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#41-game-setting)
+
+    ii. [OBJECTIVE OF THE PLAYER](https://github.com/SRahm24/Enemy-Dead-Ahead/wiki/Concept-Document#42-objective-of-the-player)
 
 # 1 GAME OVERVIEW
 * **TITLE**: Enemy Dead Ahead!
@@ -44,5 +52,5 @@ Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorpo
 ## 4.1 Game Setting
 The game takes place on a grid of squares, where each player takes turns trying to guess the location of their opponent's ships.
 ## 4.2 Objective of the Player
-The goal of Battleship is to sink all of your opponent's ships before they sink all of yours. The player will take turns with the AI, guessing the coordinates of their opponent's ships in order to try to hit and sink them. The player who sinks all of their opponent's ships first is the winner, unless the AI manages to outsmart the player and sink their fleet first.
+The goal is to sink all of your opponent's ships before they sink all of yours. The player will take turns with the AI, guessing the coordinates of their opponent's ships in order to try to hit and sink them. The player who sinks all of their opponent's ships first is the winner, unless the AI manages to outsmart the player and sink their fleet first.
 
