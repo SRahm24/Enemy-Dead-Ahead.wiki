@@ -1,4 +1,13 @@
 # CONTENTS
+[GAME OVERVIEW](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#1-game-overview)
+[HIGH CONCEPT](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#11-high-concept)
+[GAME FEATURES](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#2-game-features)
+[UNIQUE SELLING POINTS](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#21-unique-selling-points)
+[GAME OBJECTIVES](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#3-game-objectives)
+[SUB-OBJECTIVES](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#31-sub-objectives)
+[PREMISE](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#4-the-premise)
+[GAME SETTING](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#41-game-setting)
+[PLAYER’S ROLE](https://github.com/ProfessorAkram/CosmicCalameities/wiki/Concept-Document#42-players-role)
 
 # 1 GAME OVERVIEW
 * **TITLE**: Enemy Dead Ahead!
@@ -10,7 +19,7 @@
 ***
 
 ## 1.1 Synopsis
-Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorporates elements such as a dynamically shifting playing field and quick time events when sending in a fire mission, to strike before the enemy vanishes. Players must remain vigilant in order to strategize for success. This is because the enemy will change their location to reflect how quickly things can change, whether or not in their favor.
+Enemy Dead Ahead is a topdown Battleship clone, that introduces quick time events and a dynamically shifting playing field. The enemy is constantly maneuvering to avoid the players strikes on the grid, introducing tension and suspense into what was originally just a simple guessing game.
 > Eliminate the enemy fleet, whose location is never known for sure and always changing. Launch a full-scale attack to ensure their destruction once and for all, but inputting the correct codes for your fire missions is the difference between life and death!
 
 ***
@@ -29,3 +38,7 @@ The objective of Battleship is to try and sink all of the opponent's ships befor
 Players will be subjected to quick-time events of inputting the correct coordinates of their suspected grid; should they fail or enter in the incorrect coordinate, the fire mission will miss, or even potentially hit, its intended target by a grid. However, your enemy has outsmarted you - they are constantly maneuvering in efforts to slip away from total annihilation - changing positions every turn before they send in a fire mission on your targets. Time is truly of the essence.
 
 ***
+
+4 Premise
+Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorporates elements such as a dynamically shifting playing field and quick time events when sending in a fire mission, to strike before the enemy vanishes. Players must remain vigilant in order to strategize for success. This is because the enemy will change their location to reflect how quickly things can change, whether or not in their favor.
+
