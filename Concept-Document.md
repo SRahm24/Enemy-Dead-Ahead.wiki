@@ -48,7 +48,7 @@ Players will be subjected to quick-time events of inputting the correct coordina
 ***
 
 # 4 Premise
-Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorporates elements such as a dynamically shifting playing field and quick time events when sending in a fire mission, to strike before the enemy vanishes. Players must remain vigilant in order to strategize for success. This is because the enemy will change their location to reflect how quickly things can change, whether or not in their favor.
+Enemy Dead Ahead reintroduces Battleship, the classic childhood game. It incorporates elements such as a dynamically shifting playing field and quick time events when sending in a fire mission, to strike before the enemy vanishes. Players must remain vigilant in order to strategize for success. This is because the enemy will immediately take their turn should the player fail the prompted quick-time event, whether or not in their favor.
 ## 4.1 Game Setting
 The game takes place on a grid of squares, where each player takes turns trying to guess the location of their opponent's ships.
 ## 4.2 Objective of the Player
